@@ -1,0 +1,6 @@
+madhephaestus/ESP32Servo @ ^0.13.0
+mikalhart/TinyGPSPlus @ ^1.0.3
+adafruit/Adafruit BMP3XX Library @ ^2.1.4
+adafruit/Adafruit BNO055 @ ^1.6.3
+adafruit/Adafruit Unified Sensor @ ^1.1.14
+bblanchon/ArduinoJson @ ^7.0.0
